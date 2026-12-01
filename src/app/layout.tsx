@@ -142,6 +142,7 @@ export const metadata: Metadata = {
     ICBM: '23.0225, 72.5714',
     'revisit-after': '7 days',
     rating: 'general',
+    developer: 'Krunal Chaudhari',
   },
 };
 
@@ -328,6 +329,7 @@ export default function RootLayout({
     <html
       lang="en"
       suppressHydrationWarning
+      data-crafted-by="Krunal Chaudhari"
       className={`${instrumentSerif.variable} ${plusJakarta.variable} ${jetbrainsMono.variable}`}
     >
       <body className="min-h-[100dvh] antialiased flex flex-col">

@@ -29,7 +29,7 @@ export default function AboutSection() {
                   <a href="#work" className="link-draw text-accent hover:text-accent-hover transition-colors">
                     featured QA projects
                   </a>{' '}
-                  and our{' '}
+                  and my{' '}
                   <a href="#skills" className="link-draw text-accent hover:text-accent-hover transition-colors">
                     verification matrix
                   </a>

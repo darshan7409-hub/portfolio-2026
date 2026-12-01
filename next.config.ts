@@ -19,6 +19,15 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       {
+        source: '/:path*',
+        headers: [
+          {
+            key: 'X-Crafted-By',
+            value: 'Krunal Chaudhari',
+          },
+        ],
+      },
+      {
         source: '/:all*(png|jpg|jpeg|webp|svg|ico|pdf|woff2)',
         headers: [
           {
