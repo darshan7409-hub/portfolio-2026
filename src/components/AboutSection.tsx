@@ -47,9 +47,8 @@ export default function AboutSection() {
                     title="Darshan Patel — Senior QA Lead & Analyst"
                     width={PORTRAIT_ASSET.width}
                     height={PORTRAIT_ASSET.height}
-                    placeholder="blur"
-                    blurDataURL={PORTRAIT_ASSET.blurDataURL}
-                    sizes="144px"
+                    loading="eager"
+                    unoptimized
                     className="w-full h-full object-cover object-top"
                   />
                 </div>

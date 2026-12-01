@@ -6,7 +6,55 @@
    Zero hard-coded hex values. All pairs verified >= 4.5:1 WCAG AA.
    ========================================================================== */
 
-:root {
+:root,
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  /* Surface & Neutral Scale (Light — Warm Cream Default) */
+  --token-canvas: oklch(0.975 0.005 60);
+  --token-surface-1: oklch(0.94 0.006 60);
+  --token-surface-2: oklch(0.98 0.005 60);
+  --token-surface-3: oklch(0.91 0.008 60);
+  --token-glass: oklch(0.99 0.004 60 / 0.65);
+
+  /* Ink / Foreground Scale (Light — AA verified) */
+  --token-ink-primary: oklch(0.16 0.010 60);
+  --token-ink-secondary: oklch(0.38 0.012 60);
+  --token-ink-muted: oklch(0.51 0.012 60);
+
+  /* Primary Accent: Deeper Copper Amber (Light — AA verified 4.89:1 / 4.96:1) */
+  --token-accent: oklch(0.54 0.15 62);
+  --token-accent-hover: oklch(0.49 0.16 62);
+  --token-accent-muted: oklch(0.54 0.15 62 / 0.12);
+  --token-accent-ink: oklch(0.98 0.005 60);
+
+  /* Supporting Slate (Light) */
+  --token-slate: oklch(0.45 0.065 250);
+
+  /* Borders, Glass Edge & Focus (Light) */
+  --token-border: oklch(0.16 0.005 60 / 0.10);
+  --token-border-strong: oklch(0.16 0.005 60 / 0.20);
+  --token-glass-border: oklch(0.16 0.005 60 / 0.08);
+  --token-focus-ring: oklch(0.54 0.15 62 / 0.75);
+  --token-success: oklch(0.44 0.13 155);
+  --token-danger: oklch(0.50 0.18 24);
+
+  /* Glass Surface Stops (Light) */
+  --glass-grad-1: oklch(0.99 0.004 60 / 0.78);
+  --glass-grad-2: oklch(0.96 0.006 60 / 0.56);
+  --glass-grad-3: oklch(0.985 0.004 60 / 0.70);
+  --glass-inset-top: oklch(1 0 0 / 0.85);
+  --glass-inset-bot: oklch(0.16 0.01 60 / 0.06);
+  --glass-shadow-a: oklch(0.20 0.02 60 / 0.12);
+  --glass-shadow-b: oklch(0.20 0.02 60 / 0.06);
+  --glass-spotlight: oklch(0.54 0.15 62 / 0.06);
+  --glass-edge-start: oklch(0.54 0.15 62 / 0.45);
+  --glass-edge-end: oklch(0.45 0.065 250 / 0.30);
+
+  --grain-opacity: 0.02;
+}
+
+:root[data-theme="dark"] {
   color-scheme: dark;
 
   /* Surface & Neutral Scale (Dark) */
@@ -53,53 +101,6 @@
   --grain-opacity: 0.03;
 }
 
-:root[data-theme="light"] {
-  color-scheme: light;
-
-  /* Surface & Neutral Scale (Light — Warm Cream) */
-  --token-canvas: oklch(0.975 0.005 60);
-  --token-surface-1: oklch(0.94 0.006 60);
-  --token-surface-2: oklch(0.98 0.005 60);
-  --token-surface-3: oklch(0.91 0.008 60);
-  --token-glass: oklch(0.99 0.004 60 / 0.65);
-
-  /* Ink / Foreground Scale (Light — AA verified) */
-  --token-ink-primary: oklch(0.16 0.010 60);
-  --token-ink-secondary: oklch(0.38 0.012 60);
-  --token-ink-muted: oklch(0.51 0.012 60);
-
-  /* Primary Accent: Deeper Copper Amber (Light — AA verified 4.89:1 / 4.96:1) */
-  --token-accent: oklch(0.54 0.15 62);
-  --token-accent-hover: oklch(0.49 0.16 62);
-  --token-accent-muted: oklch(0.54 0.15 62 / 0.12);
-  --token-accent-ink: oklch(0.98 0.005 60);
-
-  /* Supporting Slate (Light) */
-  --token-slate: oklch(0.45 0.065 250);
-
-  /* Borders, Glass Edge & Focus (Light) */
-  --token-border: oklch(0.16 0.005 60 / 0.10);
-  --token-border-strong: oklch(0.16 0.005 60 / 0.20);
-  --token-glass-border: oklch(0.16 0.005 60 / 0.08);
-  --token-focus-ring: oklch(0.54 0.15 62 / 0.75);
-  --token-success: oklch(0.44 0.13 155);
-  --token-danger: oklch(0.50 0.18 24);
-
-  /* Glass Surface Stops (Light) */
-  --glass-grad-1: oklch(0.99 0.004 60 / 0.78);
-  --glass-grad-2: oklch(0.96 0.006 60 / 0.56);
-  --glass-grad-3: oklch(0.985 0.004 60 / 0.70);
-  --glass-inset-top: oklch(1 0 0 / 0.85);
-  --glass-inset-bot: oklch(0.16 0.01 60 / 0.06);
-  --glass-shadow-a: oklch(0.20 0.02 60 / 0.12);
-  --glass-shadow-b: oklch(0.20 0.02 60 / 0.06);
-  --glass-spotlight: oklch(0.54 0.15 62 / 0.06);
-  --glass-edge-start: oklch(0.54 0.15 62 / 0.45);
-  --glass-edge-end: oklch(0.45 0.065 250 / 0.30);
-
-  --grain-opacity: 0.02;
-}
-
 @theme inline {
   --font-serif: var(--font-instrument-serif), Georgia, serif;
   --font-display: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
@@ -140,27 +141,30 @@ html {
   -webkit-overflow-scrolling: touch;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
   overflow-x: clip;
 }
 
 body {
   background-color: var(--token-canvas);
   background-image:
-    radial-gradient(52% 42% at 80% 6%, oklch(0.74 0.14 68 / 0.075), transparent 72%),
-    radial-gradient(46% 40% at 14% 24%, oklch(0.62 0.055 250 / 0.06), transparent 72%);
+    radial-gradient(52% 42% at 80% 6%, oklch(0.54 0.15 62 / 0.07), transparent 72%),
+    radial-gradient(46% 40% at 14% 24%, oklch(0.45 0.065 250 / 0.05), transparent 72%);
   color: var(--token-ink-primary);
   font-family: var(--font-display);
   font-size: 1rem;
   line-height: 1.6;
   margin: 0;
+  min-height: 100vh;
   min-height: 100dvh;
+  overflow-x: hidden;
   overflow-x: clip;
 }
 
-:root[data-theme="light"] body {
+:root[data-theme="dark"] body {
   background-image:
-    radial-gradient(52% 42% at 80% 6%, oklch(0.54 0.15 62 / 0.07), transparent 72%),
-    radial-gradient(46% 40% at 14% 24%, oklch(0.45 0.065 250 / 0.05), transparent 72%);
+    radial-gradient(52% 42% at 80% 6%, oklch(0.74 0.14 68 / 0.075), transparent 72%),
+    radial-gradient(46% 40% at 14% 24%, oklch(0.62 0.055 250 / 0.06), transparent 72%);
 }
 
 ::selection {
@@ -366,10 +370,10 @@ body {
 
 /* Unified Project Card Accent Mapping (same surface-2 base, thin accent hue only) */
 .card-accent-scope {
-  --card-accent: var(--ca-dark);
-}
-:root[data-theme="light"] .card-accent-scope {
   --card-accent: var(--ca-light);
+}
+:root[data-theme="dark"] .card-accent-scope {
+  --card-accent: var(--ca-dark);
 }
 
 /* Link left-to-right underline draw */
@@ -436,8 +440,8 @@ body {
   color: #ffffff !important;
   box-shadow: 0 8px 20px -6px rgba(36, 41, 47, 0.45);
 }
-:root:not([data-theme="light"]) .social-brand-github:hover,
-:root:not([data-theme="light"]) .social-brand-github:focus-visible {
+:root[data-theme="dark"] .social-brand-github:hover,
+:root[data-theme="dark"] .social-brand-github:focus-visible {
   background: #ffffff !important;
   border-color: #ffffff !important;
   color: #181717 !important;
@@ -472,10 +476,10 @@ body {
 }
 
 /* Theme-switched SVG logos without client JS re-renders */
-:root[data-theme="light"] .theme-dark-only {
+:root:not([data-theme="dark"]) .theme-dark-only {
   display: none;
 }
-:root:not([data-theme="light"]) .theme-light-only {
+:root[data-theme="dark"] .theme-light-only {
   display: none;
 }
 

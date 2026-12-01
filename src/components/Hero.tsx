@@ -7,7 +7,7 @@ import SocialLinks from './SocialLinks';
 import { HeroTextReveal, ParallaxFrame, StatCounter } from './MotionPrimitives';
 import { PORTRAIT_ASSET, PROFILE } from '@/data/portfolio';
 
-export default function Hero({ hasRealCv = true }: { hasRealCv?: boolean }) {
+export default function Hero() {
   return (
     <section
       id="top"
@@ -91,8 +91,9 @@ export default function Hero({ hasRealCv = true }: { hasRealCv?: boolean }) {
                   width={PORTRAIT_ASSET.width}
                   height={PORTRAIT_ASSET.height}
                   priority
+                  loading="eager"
+                  unoptimized
                   fetchPriority="high"
-                  sizes="(max-width: 640px) 90vw, (max-width: 1024px) 384px, 32vw"
                   className="w-full h-full object-cover object-top"
                 />
                 <figcaption
